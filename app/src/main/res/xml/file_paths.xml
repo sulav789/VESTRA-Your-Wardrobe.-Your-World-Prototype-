@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="vestra_assets" path="vestra/" />
+    <cache-path name="vestra_exports" path="exports/" />
+</paths>
