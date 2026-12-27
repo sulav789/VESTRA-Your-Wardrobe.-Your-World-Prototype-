@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="VESTRA. Your Wardrobe. Your World.">
+  <rect width="1280" height="340" rx="24" fill="#14110f"/>
+  <rect x="24" y="24" width="1232" height="292" rx="14" fill="none" stroke="#c9a86a" opacity="0.5"/>
+  <g text-anchor="middle" font-family="Georgia, Times New Roman, serif" fill="#f4ecdd">
+    <text x="640" y="170" font-size="92" letter-spacing="18">VESTRA</text>
+    <text x="640" y="232" font-size="28" letter-spacing="6" fill="#c9a86a">YOUR WARDROBE. YOUR WORLD.</text>
+  </g>
+</svg>

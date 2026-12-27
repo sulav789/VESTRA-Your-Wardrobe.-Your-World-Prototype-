@@ -1,9 +1,24 @@
-# VESTRA — Offline Digital Wardrobe & 2D Virtual Dressing Studio
+<div align="center">
 
-**Tagline:** *YOUR WARDROBE. YOUR WORLD.*  
-**Vision:** *Your personal wardrobe, digitally recreated.*
+<img src="docs/banner.svg" alt="VESTRA. Your Wardrobe. Your World." width="100%" />
 
-VESTRA is a native Android application built with **Kotlin**, **Jetpack Compose**, **Material 3**, **Room**, and a dedicated local 2D graphics engine (`:dressing-engine`). Once assets are imported, every wardrobe, body calibration, dressing composition (`APPLY`), outfit restoration, and image export workflow operates **100% offline on the device** with **zero AI SDKs or cloud processing**.
+**An offline digital wardrobe and 2D dressing studio for Android**
+
+![Status](https://img.shields.io/badge/Status-Prototype-f59e0b)
+![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&logoColor=white)
+
+[Architecture](#architecture--module-boundaries) · [Dressing engine](#2d-dressing-engine-dressing-engine) · [Limitations](#honest-scope--technical-limitations) · [Build](#build-test--release-instructions) · [Contributing](CONTRIBUTING.md)
+
+</div>
+
+## Highlights
+
+- Keep your clothes in a digital wardrobe on your own phone.
+- Calibrate a body model and layer garments on it.
+- Adjust position, size and layer order, with undo and redo.
+- Save and export outfits. No account needed.
 
 ---
 
@@ -89,3 +104,9 @@ Output: `app/build/outputs/apk/debug/app-debug.apk`
    Outputs:
    - `app/build/outputs/apk/release/app-release.apk`
    - `app/build/outputs/bundle/release/app-release.aab`
+
+---
+
+## Author
+
+**Sulav Thakur** · [GitHub](https://github.com/sulav789)
